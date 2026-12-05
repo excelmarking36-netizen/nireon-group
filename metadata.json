@@ -1,0 +1,6 @@
+{
+  "name": "Nireon Group",
+  "description": "Nireon Group represents authors and rights holders across film, television, and international dramatic and translation rights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
